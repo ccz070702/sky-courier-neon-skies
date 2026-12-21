@@ -1,0 +1,1 @@
+{"description":"Sky Courier — Neon Skies: an original offline flight game. Dodge storm rocks, chase coin arcs, deliver the mail by sunset.","engines":{"node":">=22.18.0"},"license":"MIT","name":"sky-courier-neon-skies","private":true,"scripts":{"check":"npx --yes tsc --noEmit","start":"npx --yes serve game"},"version":"1.0.0"}
