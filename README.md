@@ -5,10 +5,10 @@ browser. You are the sunset mail courier: dodge floating storm rocks and
 thunderheads, chase coin arcs, manage your boost meter, and see how far
 into the neon dusk you can fly before your three hearts run out.
 
-![Menu](screenshots/menu.png)
-![Gameplay](screenshots/play.png)
-![Boosting past a storm rock with shield up](screenshots/boost.png)
-![Game over](screenshots/gameover.png)
+![Menu](screenshots/1-menu.png)
+![Gameplay](screenshots/2-play.png)
+![Boosting past a storm rock with shield up](screenshots/3-boost.png)
+![Game over](screenshots/4-gameover.png)
 
 ## Play
 
@@ -55,7 +55,7 @@ No install, no server, no network:
 
 ```
 .
-├── main.ts            # TypeScript source of truth (typed, ~1000 lines)
+├── main.ts            # make.fun dossier entry (copies game/ + screenshots/, writes dossier.json) (typed, ~1000 lines)
 ├── package.json       # Node >= 22.18, start/check scripts
 ├── tsconfig.json
 ├── LICENSE            # MIT
@@ -66,7 +66,7 @@ No install, no server, no network:
 └── screenshots/       # real captures from the running game
 ```
 
-Architecture in `main.ts`: `RNG` (seeded, reproducible), `SoundEngine`
+Architecture in `src/sky-courier.ts`: `RNG` (seeded, reproducible), `SoundEngine`
 (WebAudio synth), `Particles` (pooled), `Background` (parallax scene),
 `Player`, `Obstacle`, `Pickup`, and `Game` (state machine:
 menu → playing → paused → gameover, spawning, scoring, HUD, screens).
@@ -74,7 +74,7 @@ menu → playing → paused → gameover, spawning, scoring, HUD, screens).
 ## Develop
 
 ```bash
-npm run check   # tsc --noEmit type check of main.ts
+npm run check   # tsc --noEmit type check
 npm start       # serve game/ locally
 ```
 
