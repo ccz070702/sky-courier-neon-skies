@@ -1,5 +1,11 @@
 # Sky Courier — Neon Skies
 
+[![make.fun bounty](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+![rank](https://make.fun/badge/best-flight-game-20261220-1200/ccz070702/sky-courier-neon-skies/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261220-1200/ccz070702/sky-courier-neon-skies/reward.svg)
+
+Entry for the [make.fun flight game bounty](https://make.fun/bounty/best-flight-game-20261220-1200).
+
 A complete, original flight game that runs **fully offline** in a desktop
 browser. You are the sunset mail courier: dodge floating storm rocks and
 thunderheads, chase coin arcs, manage your boost meter, and see how far
